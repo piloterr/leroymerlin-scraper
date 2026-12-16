@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Leroy Merlin Product API](#leroy-merlin-product-api) | `/v2/leroymerlin/product` | 3 | Live Leroy Merlin product detail for France and Romania from a URL or identifier |
-| [Leroy Merlin Search API](#leroy-merlin-search-api) | `/v2/leroymerlin/search` | 3 | Live Leroy Merlin search across France and Romania |
+| [Leroy Merlin Product API](#leroy-merlin-product-api) | `/v2/leroymerlin/product` | 300 | Live Leroy Merlin product detail for France and Romania from a URL or identifier |
+| [Leroy Merlin Search API](#leroy-merlin-search-api) | `/v2/leroymerlin/search` | 300 | Live Leroy Merlin search across France and Romania |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Live Leroy Merlin product detail for France and Romania from a URL or identifier: offers, currency, images, features and store context.
 
-`GET | POST https://api.piloterr.com/v2/leroymerlin/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/leroymerlin/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -277,7 +277,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Live Leroy Merlin search across France and Romania: title, URL, price, currency, brand, seller, rating and pagination.
 
-`GET | POST https://api.piloterr.com/v2/leroymerlin/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/leroymerlin/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -488,7 +488,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/leroymerlin/product` **3**, `/v2/leroymerlin/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/leroymerlin/product` **300**, `/v2/leroymerlin/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Leroy Merlin API return?
 
